@@ -45,6 +45,9 @@ Hi, my name is Valentin.
   <a href="https://github.com/Valiice/EmoteReactor"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B7%5D.DownloadCount&label=EmoteReactor&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="EmoteReactor downloads" /></a>
   <a href="https://github.com/Valiice/LootTracker"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B1%5D.DownloadCount&label=Drop%20Rate%20Logger&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="Drop Rate Logger downloads" /></a>
   <a href="https://github.com/Valiice/RaceFilter"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B8%5D.DownloadCount&label=RaceFilter&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="RaceFilter downloads" /></a>
+  <br/>
+  <a href="https://github.com/Valiice/PlatePeek"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B9%5D.DownloadCount&label=PlatePeek&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="PlatePeek downloads" /></a>
+  <a href="https://github.com/Valiice/Culprit"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B10%5D.DownloadCount&label=Culprit&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="Culprit downloads" /></a>
 </div>
 
 <br/>
