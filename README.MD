@@ -48,6 +48,12 @@ Hi, my name is Valentin.
   <br/>
   <a href="https://github.com/Valiice/PlatePeek"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B9%5D.DownloadCount&label=PlatePeek&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="PlatePeek downloads" /></a>
   <a href="https://github.com/Valiice/Culprit"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B10%5D.DownloadCount&label=Culprit&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="Culprit downloads" /></a>
+  <a href="https://github.com/Valiice/Chaperone"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B11%5D.DownloadCount&label=Chaperone&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="Chaperone downloads" /></a>
+  <a href="https://github.com/Valiice/MitRecap"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B12%5D.DownloadCount&label=MitRecap&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="MitRecap downloads" /></a>
+  <a href="https://github.com/Valiice/ReportHelper"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B13%5D.DownloadCount&label=ReportHelper&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="ReportHelper downloads" /></a>
+  <br/>
+  <a href="https://github.com/Valiice/SmartExpertDelivery"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B14%5D.DownloadCount&label=Smart%20Expert%20Delivery&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="Smart Expert Delivery downloads" /></a>
+  <a href="https://github.com/Valiice/DupeFinder"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fcdn.jsdelivr.net%2Fgh%2FValiice%2FDalamudPluginRepo%40master%2Frepo.json&query=%24%5B15%5D.DownloadCount&label=Dupe%20Finder&labelColor=1a1b26&color=7aa2f7&style=flat-square" alt="Dupe Finder downloads" /></a>
 </div>
 
 <br/>
